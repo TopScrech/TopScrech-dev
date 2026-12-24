@@ -3,12 +3,12 @@
   <meta name="description" content="Get personalized support and answers to your questions about iOS development and my apps" />
 </svelte:head>
 
-<div class="min-h-screen bg-amber-100 px-5 py-8 text-stone-900 sm:px-6 sm:py-10">
+<div class="min-h-screen bg-amber-100 px-5 py-8 text-stone-900 dark:bg-[#12101c] dark:text-[#f6efdc] sm:px-6 sm:py-10">
   <div class="mx-auto max-w-6xl space-y-6">
-    <header class="block-card bg-lime-300 p-6 sm:p-8">
+    <header class="block-card bg-lime-300 dark:bg-[#2b7540] p-6 sm:p-8">
       <div class="flex flex-wrap items-center justify-between gap-4">
         <div>
-          <p class="text-xs font-black tracking-[0.2em] text-stone-800">TopScrech</p>
+          <p class="text-xs font-black tracking-[0.2em] text-stone-800 dark:text-[#f6efdc]">TopScrech</p>
           <h1 class="text-4xl font-black tracking-tight sm:text-5xl">App Support</h1>
           <p class="mt-2 max-w-3xl text-sm font-semibold sm:text-base">
             Direct support for my iOS apps, libraries, and AltStore releases
@@ -16,7 +16,7 @@
         </div>
         <a
           href="/"
-          class="rounded-full border-4 border-stone-900 bg-amber-100 px-4 py-2 text-sm font-black shadow-[4px_4px_0_#111]"
+          class="rounded-full border-4 border-stone-900 dark:border-[#f6efdc] bg-amber-100 dark:bg-[#1c1930] px-4 py-2 text-sm font-black shadow-[4px_4px_0_#111] dark:shadow-[4px_4px_0_#4d4478]"
         >
           View portfolio
         </a>
@@ -24,19 +24,19 @@
     </header>
 
     <section class="grid gap-4 lg:grid-cols-[1.2fr_0.8fr]">
-      <article class="block-card bg-yellow-200 p-6">
+      <article class="block-card bg-yellow-200 dark:bg-[#5a42a6] p-6">
         <h2 class="text-3xl font-black sm:text-4xl">How can I help you</h2>
         <p class="mt-3 max-w-2xl text-sm font-semibold sm:text-base">
           Ask about app behavior, report bugs, request fixes, or get help installing and updating builds
         </p>
-        <div class="mt-5 inline-flex items-center rounded-full border-2 border-stone-900 bg-emerald-200 px-4 py-2 text-xs font-black uppercase tracking-[0.14em]">
+        <div class="mt-5 inline-flex items-center rounded-full border-2 border-stone-900 dark:border-[#f6efdc] bg-emerald-200 dark:bg-[#1c1930] px-4 py-2 text-xs font-black uppercase tracking-[0.14em]">
           Typical response time: a few hours on business days
         </div>
       </article>
 
-      <article class="block-card bg-orange-200 p-6">
+      <article class="block-card bg-orange-200 dark:bg-[#a8431b] p-6">
         <div class="flex flex-col items-center text-center">
-          <div class="h-32 w-32 overflow-hidden rounded-full border-4 border-stone-900 bg-white shadow-[4px_4px_0_#111]">
+          <div class="h-32 w-32 overflow-hidden rounded-full border-4 border-stone-900 dark:border-[#f6efdc] bg-white dark:bg-[#1c1930] shadow-[4px_4px_0_#111] dark:shadow-[4px_4px_0_#4d4478]">
             <img
               src="/sergei.webp"
               alt="Sergei Saliukov"
@@ -52,10 +52,10 @@
     <section class="grid gap-4 md:grid-cols-2">
       <a
         href="mailto:topscrech@icloud.com"
-        class="block-card bg-sky-200 p-6 transition-transform duration-150 hover:-translate-y-0.5"
+        class="block-card bg-sky-200 dark:bg-[#1a5c96] p-6 transition-transform duration-150 hover:-translate-y-0.5"
       >
         <div class="flex items-center gap-3">
-          <span class="inline-flex h-11 w-11 items-center justify-center rounded-xl border-2 border-stone-900 bg-white">
+          <span class="inline-flex h-11 w-11 items-center justify-center rounded-xl border-2 border-stone-900 dark:border-[#f6efdc] bg-white dark:bg-[#1c1930]">
             <svg
               class="h-6 w-6"
               fill="none"
@@ -84,10 +84,10 @@
         href="https://t.me/TopScrech"
         target="_blank"
         rel="noopener noreferrer"
-        class="block-card bg-cyan-200 p-6 transition-transform duration-150 hover:-translate-y-0.5"
+        class="block-card bg-cyan-200 dark:bg-[#9c3073] p-6 transition-transform duration-150 hover:-translate-y-0.5"
       >
         <div class="flex items-center gap-3">
-          <span class="inline-flex h-11 w-11 items-center justify-center rounded-xl border-2 border-stone-900 bg-white">
+          <span class="inline-flex h-11 w-11 items-center justify-center rounded-xl border-2 border-stone-900 dark:border-[#f6efdc] bg-white dark:bg-[#1c1930]">
             <svg
               class="h-6 w-6"
               fill="currentColor"

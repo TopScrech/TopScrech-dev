@@ -4,7 +4,7 @@ export const apps: App[] = [
   {
     name: "FanControl",
     category: "Utilities",
-    description: "Fan control for macOS",
+    description: "Keep your Mac cool and quiet",
     iconName: "fancontrol",
     technologies: [
       "SMC",
@@ -19,7 +19,7 @@ export const apps: App[] = [
   {
     name: "Bisquit.Host",
     category: "Pterodactyl Client",
-    description: "Powerful server management tool for Pterodactyl panel",
+    description: "Powerful server management tool",
     iconName: "bisquit-host",
     technologies: [
       "SwiftData",

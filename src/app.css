@@ -54,6 +54,13 @@ code, pre {
   transition: transform 180ms ease;
 }
 
+@media (prefers-color-scheme: dark) {
+  .block-card {
+    border-color: #f6efdc;
+    box-shadow: 8px 8px 0 #4d4478;
+  }
+}
+
 .portfolio .block-card:hover {
   transform: translate(-2px, -2px);
 }

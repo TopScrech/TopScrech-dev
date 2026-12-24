@@ -50,10 +50,81 @@ export const socials = [
   { label: "Email", handle: "topscrech@icloud.com", href: "mailto:topscrech@icloud.com" }
 ];
 
-export const redesigns = [
-  { slug: "terminal", name: "Terminal", blurb: "Dark CLI session, monospace, phosphor green" },
-  { slug: "editorial", name: "Editorial", blurb: "Magazine index, big serif, warm paper" },
-  { slug: "glass", name: "Glass", blurb: "Apple-style app shelf, soft gradients, icon-first" },
-  { slug: "swiss", name: "Swiss", blurb: "Strict grid, black & white, one red accent" },
-  { slug: "retro", name: "Retro Mac", blurb: "System 7 desktop with draggable-looking windows" }
+export type Redesign = { slug: string; name: string; blurb: string };
+
+export const redesigns: (Redesign & { variants: Redesign[] })[] = [
+  {
+    slug: "retro",
+    name: "Retro Mac",
+    blurb: "System 7 desktop with draggable-looking windows",
+    variants: [
+      { slug: "color", name: "Colour", blurb: "The same desktop with System 7.5 colour windows" }
+    ]
+  },
+  {
+    slug: "stickers",
+    name: "Stickers",
+    blurb: "App icons slapped on a laptop lid, tap for details",
+    variants: []
+  },
+  {
+    slug: "parcel",
+    name: "Parcel",
+    blurb: "Shipping labels with App Store ID barcodes",
+    variants: []
+  },
+  {
+    slug: "metro",
+    name: "Metro",
+    blurb: "Transit map where lines are shared frameworks",
+    variants: []
+  },
+  {
+    slug: "town",
+    name: "Town",
+    blurb: "Isometric island, one floor per framework",
+    variants: []
+  },
+  {
+    slug: "depth",
+    name: "Depth",
+    blurb: "A submarine dive from the browser to the hardware",
+    variants: []
+  },
+  {
+    slug: "planisphere",
+    name: "Planisphere",
+    blurb: "Star disc you turn, every star is a framework",
+    variants: []
+  },
+  {
+    slug: "loud",
+    name: "Loud",
+    blurb: "Nothing but giant names that squash under the pointer",
+    variants: []
+  },
+  {
+    slug: "jumper",
+    name: "Jumper",
+    blurb: "Everything knitted, icons included",
+    variants: []
+  },
+  {
+    slug: "gumball",
+    name: "Gumball",
+    blurb: "Turn the crank, get an app",
+    variants: []
+  },
+  {
+    slug: "records",
+    name: "Records",
+    blurb: "A crate of LPs with a drawn sleeve for each app",
+    variants: []
+  },
+  {
+    slug: "chat",
+    name: "Chat",
+    blurb: "A conversation instead of a page",
+    variants: []
+  }
 ];
