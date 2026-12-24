@@ -59,8 +59,16 @@
 {#snippet hero(kind: string)}
   <svg viewBox="0 0 220 170" aria-hidden="true" fill="none" stroke="#111" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
     {#if kind === "mac"}
-      <path d="M38 130h144l18 22H20Z" fill="#c9ced6" /><rect x="42" y="28" width="136" height="102" rx="9" fill="#eef1f5" />
-      {@render face(110, 70, "worry")}<path d="M54 14q8-8 0-14M110 14q8-8 0-14M166 14q8-8 0-14" /><path d="M160 48q-9 14 0 17t0-17" fill="#38b6ff" />
+      <path d="M62 19q-7-4 0-8t0-8M110 19q-7-4 0-8t0-8M158 19q-7-4 0-8t0-8" stroke-width="4" />
+      <!-- Lid: aluminium shell, black bezel, screen, camera notch -->
+      <rect x="40" y="27" width="140" height="92" rx="11" fill="#d9dee6" />
+      <rect x="46" y="33" width="128" height="84" rx="6" fill="#111" stroke="none" /><rect x="51" y="38" width="118" height="74" rx="3" fill="#ffd9c2" stroke="none" />
+      <path d="M95 36h30v5q0 5-5 5h-20q-5 0-5-5Z" fill="#111" stroke="none" />
+      {@render face(110, 69, "worry")}<path d="M155 50q-9 14 0 17t0-17" fill="#38b6ff" stroke-width="4" />
+      <!-- Deck: keyboard, trackpad, front edge with the thumb cut-out -->
+      <path d="M40 119h140l24 33H16Z" fill="#d9dee6" /><path d="M54 124h112l9 13H45Z" fill="#111" stroke="none" /><path d="M56 128h108M53 133h114" stroke="#aab3c0" stroke-width="2.5" stroke-dasharray="6 3" stroke-linecap="butt" />
+      <path d="M89 141h42l3 9H86Z" fill="#bcc4d0" stroke-width="2.5" />
+      <path d="M16 152h188v4q0 8-9 8H25q-9 0-9-8Z" fill="#aab3c0" /><path d="M95 153h30q-2 5-7 5h-16q-5 0-7-5Z" fill="#111" stroke="none" />
     {:else if kind === "server"}
       <rect x="55" y="12" width="110" height="144" rx="7" fill="#5a6478" /><path d="M55 48h110M55 122h110" /><circle cx="74" cy="30" r="5" fill="#7ddc5a" /><circle cx="92" cy="30" r="5" fill="#ffe14a" /><path d="M118 30h32M74 139h76" />
       {@render face(110, 74, "shout")}
